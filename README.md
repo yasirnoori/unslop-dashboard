@@ -74,4 +74,6 @@ unslop-dashboard/
 
 ## Credits
 
-Designed by Yasir Ahmad Noori (asirdesign). MIT license.
+Designed by [Yasir Noori](https://yasirnoori.com). MIT license.
+
+**Have a project in mind?** [Book a 15-minute call](https://cal.com/yasirahmad-noori-aqmun4/15min)
